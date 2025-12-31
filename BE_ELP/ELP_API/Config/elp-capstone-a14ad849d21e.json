@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "elp-capstone",
+  "private_key_id": "a14ad849d21ecbb02f60ea70a3d9298b72c91957",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCxxFLnvHfuEoFJ\n9EioEN+pGwfkhjag6RakM0Zxsi2Kml+K5/lznJbZM07/w1dY6VrlWiVASNKMl6jG\ntLxZ4GtNmNGvHobWXcgHmUXm/rBhOe93bUSH3VFt5EJPeBMdD5RHd0DcMdCShd6q\nJmpPL2wbH761NBu2C4Y+WFp9qhhSWhQ9u8Hx+MUWfEQnHeeveEklWksZbgA6Vm8c\nJ2tD8/OmEIw4Rny4KhJi7OsyTP96PnYJnfi4uVcczgDxp5ByhWkknerCvqnZGZt0\nqAojofFP2NRy9uBFk5eljC5epgOgJKMlri85RBj+nFdJDEsTean+lJ0CQ1tEx9zD\nkhhDJAYhAgMBAAECggEAAWYJok6ExJRldt688PbV7jAlJDqcLusLo86UGoI2KGC1\nl9xiaG0m5PJvpPj98cbK9HDxAjkU0EMJput5VIX26igInb+1NnYLvlwbSB3a5uTs\nUS+EjR/p7lgbpVukJTgi9FsTrNq7NJuLhYp/msHWmQNllXX41QXw9gJKiT2csPcp\nYzVFzNKfRENP96bl1BqAW2LUIZiiuY8b0cEaU/mtKFK2KQWkd/kdrD28bdIHFnFL\nxearnc1lhN87Ser2jVMnx2huAtWgCIVSEXU3i5FA4QMSuKaW6BL6DMTSauhBc5v9\n2EL3wa7XA/ZrDAvN6N12zUpPB5VQuRPlR5yvDDf8PQKBgQD3+WP8yEE9E1tHKJOS\nCGsev23N+vXYUFGF3PFACAvQgbsTOABdnhrk5RH7PcTPdnYclLfq8KqnxHF8jUK9\nfgIxwFmrsu6PblxXcEF9JzQK8BiJvYU+UHshVrAmV7gXCt2/QoaC94e8wQu49DdI\n983CcdpCyvrmFF10ISmTg/jkRQKBgQC3hTmr88jAXXl0CRzbDSHEabDVPTuAxOvM\nAqqc2P00zTf+8F8Ew5T3oAX1LJnhoNtvvCa8fmxAEIEtk/GVku1Y5XGXf6jyGDDC\nIrQGbg68GLVVA0MRqq3bajJRWXne4jeCo+k0+lENc7/wU8zN3o1pRLQlNlVLKgmp\nrs4QGJmuLQKBgQCLO862msJ2xq2T0Oa7MlrjUt0WsPjlUoPTw/D54QqxMoaWDfW2\nmxXCvBRSm6YsTvmWprJ2ClfoB1cpdi+pMl2NDdHLpJZqlq7msbMz0JVaJuHARVfR\nW2MnnwMdJFfLKGDGCVZ5pv7iLwqj+Qwpvmob6c2Bf3NNSNYIZK5xk8JmeQKBgQCw\nRfoYLQgFpYM0LlCWIu3tP+uHVtJhpEQs597C2zWS0w9XA8DwzX+3vfAbB+UisKQ1\nlc7LPM9zVacOhU0F82OhAHn0H73CE/Q5dKXgizQB/eWmq4RvYratyzpbowsJR9Yz\n2Ib2yPyzZBvXllZg48SGeWRjXeXdVZqEbpAlK8vpXQKBgQDU2U2/4imi1HzSggX+\n1bUAXviy9npApv0HODvVH4JIyDYo+ViKg8Ug2m+qxYmBHbGCga6heKyaKYgKRbdv\niB1xphHg1G0oEtfIRVfxWrJoVAmNdFmiovmQ/iHsCQDHSP//RoFO5bCSGocFq5MI\nZ8JGWCDvklXlH4oD6YLklczt7Q==\n-----END PRIVATE KEY-----\n",
+  "client_email": "elp-capstone@elp-capstone.iam.gserviceaccount.com",
+  "client_id": "108443144141799029345",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/elp-capstone%40elp-capstone.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
